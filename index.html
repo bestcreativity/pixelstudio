@@ -177,6 +177,13 @@ h2 em{font-style:italic;background:linear-gradient(100deg,var(--brass-bright),va
 .chip[aria-pressed="true"]{background:linear-gradient(135deg,var(--blue),var(--blue-deep));border-color:transparent;color:#fff;box-shadow:0 12px 30px -10px rgba(59,139,255,.8)}
 .grid{display:grid;gap:30px}
 @media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+.group-label{grid-column:1/-1;display:flex;align-items:center;gap:18px;margin:16px 0 -8px;pointer-events:none}
+.group-label:first-child{margin-top:0}
+.group-label.hide{display:none}
+.group-title{font-family:var(--serif);font-weight:600;font-style:italic;font-size:1.85rem;line-height:1;white-space:nowrap;color:#fff}
+.group-line{flex:1;height:1px;min-width:24px;background:linear-gradient(90deg,rgba(201,163,92,.65),rgba(125,185,255,.35),transparent)}
+.group-count{font-size:.68rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--brass-bright);white-space:nowrap}
+@media(max-width:560px){.group-title{font-size:1.5rem}.group-label{gap:12px}}
 .card{display:flex;flex-direction:column;background:linear-gradient(165deg,rgba(255,255,255,.065),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;backdrop-filter:blur(8px);transition:border-color .4s,box-shadow .4s;transform-style:preserve-3d;will-change:transform}
 .card:hover{border-color:rgba(125,185,255,.5);box-shadow:0 38px 70px -30px rgba(0,0,0,.9),0 18px 44px -22px rgba(20,80,216,.45)}
 .card.hide{display:none}
@@ -234,6 +241,9 @@ a,button{touch-action:manipulation;-webkit-tap-highlight-color:rgba(125,185,255,
 .service::before,.step::before,.poster .motif,.player-bar,.card-media::after,.badge,.dur{pointer-events:none}
 .btn{pointer-events:auto;cursor:pointer;z-index:2}
 .btn::before{pointer-events:none}
+.btn:active{filter:brightness(1.18)}
+.chip:active,.sound-btn:active,.card-sound:active{filter:brightness(1.25)}
+a:active{filter:brightness(1.15)}
 .brand,.nav-links a,.chip,.hero-email a,.work-note a,.footer-links a{position:relative;z-index:3;pointer-events:auto}
 .chip{cursor:pointer}
 .sound-btn{z-index:6;pointer-events:auto;cursor:pointer}
@@ -262,7 +272,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue-bright);outlin
     <nav class="nav-links" aria-label="Page sections">
       <a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#contact">Contact</a>
     </nav>
-    <a class="btn btn-blue btn-sm magnetic" href="mailto:adetoyebiridwan1.0@gmail.com?subject=New%20video%20project%20for%20Pixel%20Studio&amp;body=Hello%20Adetoyebi%2C%0A%0AI%20saw%20your%20Pixel%20Studio%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20video%20for%20my%20brand.%0A%0A">Start a project</a>
+    <a class="btn btn-blue btn-sm magnetic" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=adetoyebiridwan1.0@gmail.com&amp;su=New%20video%20project%20for%20Pixel%20Studio&amp;body=Hello%20Adetoyebi%2C%0A%0AI%20saw%20your%20Pixel%20Studio%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20video%20for%20my%20brand.%0A%0A" target="_blank" rel="noopener">Start a project</a>
   </div>
 </header>
 
@@ -281,9 +291,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue-bright);outlin
           <p class="owner">by <strong>Adetoyebi Ridwan</strong> · Video Creator | Video Editor</p>
           <div class="hero-ctas">
             <a class="btn btn-blue magnetic" href="#work">Watch the work ↓</a>
-            <a class="btn btn-glass magnetic" href="mailto:adetoyebiridwan1.0@gmail.com?subject=New%20video%20project%20for%20Pixel%20Studio&amp;body=Hello%20Adetoyebi%2C%0A%0AI%20saw%20your%20Pixel%20Studio%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20video%20for%20my%20brand.%0A%0A">Start a project</a>
+            <a class="btn btn-glass magnetic" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=adetoyebiridwan1.0@gmail.com&amp;su=New%20video%20project%20for%20Pixel%20Studio&amp;body=Hello%20Adetoyebi%2C%0A%0AI%20saw%20your%20Pixel%20Studio%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20video%20for%20my%20brand.%0A%0A" target="_blank" rel="noopener">Start a project</a>
           </div>
-          <p class="hero-email">Message me directly: <a href="mailto:adetoyebiridwan1.0@gmail.com?subject=New%20video%20project%20for%20Pixel%20Studio&amp;body=Hello%20Adetoyebi%2C%0A%0AI%20saw%20your%20Pixel%20Studio%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20video%20for%20my%20brand.%0A%0A">adetoyebiridwan1.0@gmail.com</a></p>
+          <p class="hero-email">Message me directly: <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=adetoyebiridwan1.0@gmail.com&amp;su=New%20video%20project%20for%20Pixel%20Studio&amp;body=Hello%20Adetoyebi%2C%0A%0AI%20saw%20your%20Pixel%20Studio%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20video%20for%20my%20brand.%0A%0A" target="_blank" rel="noopener">adetoyebiridwan1.0@gmail.com</a></p>
         </div>
 
         <div class="hero-player-wrap">
@@ -360,9 +370,66 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue-bright);outlin
 
       <div class="grid" id="workGrid">
 
+        <div class="group-label reveal" data-group="product"><span class="group-title">Product Films</span><span class="group-line" aria-hidden="true"></span><span class="group-count">4 concepts</span></div>
+
+        <article class="card reveal" data-kind="product">
+          <div class="card-media">
+            <video class="autoplay-video" controls muted loop playsinline preload="none" poster="image-07-2a59ba1a46ec.jpg" data-src="video-02-34bcd4a92d74.mp4" aria-label="AURALUX X9 headphones concept ad video"></video>
+            <span class="badge">Spec Ad</span><span class="dur">1:04</span>
+            <button class="card-sound" type="button" aria-pressed="false">🔇 Sound on</button>
+          </div>
+          <div class="card-body">
+            <div class="card-cat">Product · Motion Graphics · 1:04</div>
+            <h3>AURALUX X9 — Premium Headphones Product Ad</h3>
+            <p>A dark-studio motion-graphics film where the headphones rotate through electric light and animated type, every cut landing on the bass.</p>
+            <div class="tags"><span>Tech Commercial</span><span>Animated Type</span><span>Sound Design</span></div>
+          </div>
+        </article>
+        <article class="card reveal" data-kind="product" style="--d:.1s">
+          <div class="card-media">
+            <video class="autoplay-video" controls muted loop playsinline preload="none" poster="image-08-d5cdae5e61fb.jpg" data-src="video-03-8f8e5db97170.mp4" aria-label="LUMIERE Renewal Serum concept ad video"></video>
+            <span class="badge">Spec Ad</span><span class="dur">1:04</span>
+            <button class="card-sound" type="button" aria-pressed="false">🔇 Sound on</button>
+          </div>
+          <div class="card-body">
+            <div class="card-cat">Beauty · Motion Graphics · 1:04</div>
+            <h3>LUMIERE Renewal Serum — Luxury Skincare Product Ad</h3>
+            <p>Champagne light, golden droplets and fine serif type — a calm, luxurious beauty film that lets the bottle glow while the words breathe.</p>
+            <div class="tags"><span>Beauty Commercial</span><span>Luxury Brand</span><span>Voiceover</span></div>
+          </div>
+        </article>
+        <article class="card reveal" data-kind="product">
+          <div class="card-media">
+            <video class="autoplay-video" controls muted loop playsinline preload="none" poster="image-09-4469b4e4e125.jpg" data-src="video-04-fed5bc4d6492.mp4" aria-label="VELOCE Watch One smartwatch concept ad video"></video>
+            <span class="badge">Spec Ad</span><span class="dur">1:04</span>
+            <button class="card-sound" type="button" aria-pressed="false">🔇 Sound on</button>
+          </div>
+          <div class="card-body">
+            <div class="card-cat">Tech · Motion Graphics · 1:04</div>
+            <h3>VELOCE Watch One — Luxury Smartwatch Product Ad</h3>
+            <p>Clean, precise and minimal — exploded layers, activity rings and wide-spaced typography in a pearl-white studio, cut to a ticking pulse.</p>
+            <div class="tags"><span>Tech Commercial</span><span>Animated Type</span><span>Sound Design</span></div>
+          </div>
+        </article>
+        <article class="card reveal" data-kind="product" style="--d:.1s">
+          <div class="card-media">
+            <video class="autoplay-video" controls muted loop playsinline preload="none" poster="image-10-98d8c6f3332d.jpg" data-src="video-05-30932b24f9a1.mp4" aria-label="FORGE Whey Isolate protein concept ad video"></video>
+            <span class="badge">Spec Ad</span><span class="dur">0:48</span>
+            <button class="card-sound" type="button" aria-pressed="false">🔇 Sound on</button>
+          </div>
+          <div class="card-body">
+            <div class="card-cat">Fitness · Motion Graphics · 0:48</div>
+            <h3>FORGE Whey Isolate — Fitness Protein Product Ad</h3>
+            <p>Bold and powerful — powder explosions, molten-orange light and huge italic type slamming in on heavy drum hits. Built for the grind.</p>
+            <div class="tags"><span>Sports Commercial</span><span>Animated Type</span><span>Voiceover</span></div>
+          </div>
+        </article>
+
+        <div class="group-label reveal" data-group="service"><span class="group-title">Service Films</span><span class="group-line" aria-hidden="true"></span><span class="group-count">2 concepts</span></div>
+
         <article class="card reveal" data-kind="service">
           <div class="card-media">
-            <video class="autoplay-video" controls muted loop playsinline preload="none" poster="image-07-7ce2d86f2275.jpg" data-src="video-02-6805f838214e.mp4" aria-label="Saffron and Smoke restaurant concept ad video"></video>
+            <video class="autoplay-video" controls muted loop playsinline preload="none" poster="image-11-7ce2d86f2275.jpg" data-src="video-06-6805f838214e.mp4" aria-label="Saffron and Smoke restaurant concept ad video"></video>
             <span class="badge">Spec Ad</span><span class="dur">1:20</span>
             <button class="card-sound" type="button" aria-pressed="false">🔇 Sound on</button>
           </div>
@@ -373,7 +440,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue-bright);outlin
             <div class="tags"><span>Food Commercial</span><span>Voiceover</span><span>Sound Design</span></div>
           </div>
         </article>
-
         <article class="card reveal" data-kind="service" style="--d:.1s">
           <div class="poster">
             <svg class="motif" width="62" height="62" viewBox="0 0 24 24" fill="none" stroke="#ecd09a" stroke-width="1.2" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12M9.5 21v-6h5v6M12 4v3"/></svg>
@@ -389,64 +455,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue-bright);outlin
           </div>
         </article>
 
-        <article class="card reveal" data-kind="product">
-          <div class="card-media">
-            <video class="autoplay-video" controls muted loop playsinline preload="none" poster="image-08-2a59ba1a46ec.jpg" data-src="video-03-34bcd4a92d74.mp4" aria-label="AURALUX X9 headphones concept ad video"></video>
-            <span class="badge">Spec Ad</span><span class="dur">1:04</span>
-            <button class="card-sound" type="button" aria-pressed="false">🔇 Sound on</button>
-          </div>
-          <div class="card-body">
-            <div class="card-cat">Product · Motion Graphics · 1:04</div>
-            <h3>AURALUX X9 — Premium Headphones Product Ad</h3>
-            <p>A dark-studio motion-graphics film where the headphones rotate through electric light and animated type, every cut landing on the bass.</p>
-            <div class="tags"><span>Tech Commercial</span><span>Animated Type</span><span>Sound Design</span></div>
-          </div>
-        </article>
-
-        <article class="card reveal" data-kind="product" style="--d:.1s">
-          <div class="card-media">
-            <video class="autoplay-video" controls muted loop playsinline preload="none" poster="image-09-d5cdae5e61fb.jpg" data-src="video-04-8f8e5db97170.mp4" aria-label="LUMIERE Renewal Serum concept ad video"></video>
-            <span class="badge">Spec Ad</span><span class="dur">1:04</span>
-            <button class="card-sound" type="button" aria-pressed="false">🔇 Sound on</button>
-          </div>
-          <div class="card-body">
-            <div class="card-cat">Beauty · Motion Graphics · 1:04</div>
-            <h3>LUMIERE Renewal Serum — Luxury Skincare Product Ad</h3>
-            <p>Champagne light, golden droplets and fine serif type — a calm, luxurious beauty film that lets the bottle glow while the words breathe.</p>
-            <div class="tags"><span>Beauty Commercial</span><span>Luxury Brand</span><span>Voiceover</span></div>
-          </div>
-        </article>
-
-        <article class="card reveal" data-kind="product">
-          <div class="card-media">
-            <video class="autoplay-video" controls muted loop playsinline preload="none" poster="image-10-4469b4e4e125.jpg" data-src="video-05-fed5bc4d6492.mp4" aria-label="VELOCE Watch One smartwatch concept ad video"></video>
-            <span class="badge">Spec Ad</span><span class="dur">1:04</span>
-            <button class="card-sound" type="button" aria-pressed="false">🔇 Sound on</button>
-          </div>
-          <div class="card-body">
-            <div class="card-cat">Tech · Motion Graphics · 1:04</div>
-            <h3>VELOCE Watch One — Luxury Smartwatch Product Ad</h3>
-            <p>Clean, precise and minimal — exploded layers, activity rings and wide-spaced typography in a pearl-white studio, cut to a ticking pulse.</p>
-            <div class="tags"><span>Tech Commercial</span><span>Animated Type</span><span>Sound Design</span></div>
-          </div>
-        </article>
-
-        <article class="card reveal" data-kind="product" style="--d:.1s">
-          <div class="card-media">
-            <video class="autoplay-video" controls muted loop playsinline preload="none" poster="image-11-98d8c6f3332d.jpg" data-src="video-06-30932b24f9a1.mp4" aria-label="FORGE Whey Isolate protein concept ad video"></video>
-            <span class="badge">Spec Ad</span><span class="dur">0:48</span>
-            <button class="card-sound" type="button" aria-pressed="false">🔇 Sound on</button>
-          </div>
-          <div class="card-body">
-            <div class="card-cat">Fitness · Motion Graphics · 0:48</div>
-            <h3>FORGE Whey Isolate — Fitness Protein Product Ad</h3>
-            <p>Bold and powerful — powder explosions, molten-orange light and huge italic type slamming in on heavy drum hits. Built for the grind.</p>
-            <div class="tags"><span>Sports Commercial</span><span>Animated Type</span><span>Voiceover</span></div>
-          </div>
-        </article>
-
       </div>
-      <p class="work-note reveal">Want a film like these for your brand? <a href="mailto:adetoyebiridwan1.0@gmail.com?subject=New%20video%20project%20for%20Pixel%20Studio&amp;body=Hello%20Adetoyebi%2C%0A%0AI%20saw%20your%20Pixel%20Studio%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20video%20for%20my%20brand.%0A%0A">email Pixel Studio</a>.</p>
+      <p class="work-note reveal">Want a film like these for your brand? <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=adetoyebiridwan1.0@gmail.com&amp;su=New%20video%20project%20for%20Pixel%20Studio&amp;body=Hello%20Adetoyebi%2C%0A%0AI%20saw%20your%20Pixel%20Studio%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20video%20for%20my%20brand.%0A%0A" target="_blank" rel="noopener">email Pixel Studio</a>.</p>
     </div>
   </section>
 
@@ -473,7 +483,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue-bright);outlin
       <h2 class="reveal">Great brands<br /><em>don't whisper.</em></h2>
       <p class="lede reveal">Tell Pixel Studio about your product or service, and let's make the video your audience can't scroll past.</p>
       <div class="contact-ctas reveal">
-        <a class="btn btn-blue magnetic" href="mailto:adetoyebiridwan1.0@gmail.com?subject=New%20video%20project%20for%20Pixel%20Studio&amp;body=Hello%20Adetoyebi%2C%0A%0AI%20saw%20your%20Pixel%20Studio%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20video%20for%20my%20brand.%0A%0A">adetoyebiridwan1.0@gmail.com</a>
+        <a class="btn btn-blue magnetic" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=adetoyebiridwan1.0@gmail.com&amp;su=New%20video%20project%20for%20Pixel%20Studio&amp;body=Hello%20Adetoyebi%2C%0A%0AI%20saw%20your%20Pixel%20Studio%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20video%20for%20my%20brand.%0A%0A" target="_blank" rel="noopener">adetoyebiridwan1.0@gmail.com</a>
         <a class="btn btn-glass magnetic" href="#work">Watch the work</a>
       </div>
     </div>
@@ -485,7 +495,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue-bright);outlin
         <div class="footer-owner">Adetoyebi Ridwan · Video Creator | Video Editor</div>
         <nav class="footer-links" aria-label="Footer">
           <a href="#services">Services</a><a href="#work">Sample Concepts</a><a href="#process">Process</a><a href="#contact">Contact</a>
-          <a href="mailto:adetoyebiridwan1.0@gmail.com?subject=New%20video%20project%20for%20Pixel%20Studio&amp;body=Hello%20Adetoyebi%2C%0A%0AI%20saw%20your%20Pixel%20Studio%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20video%20for%20my%20brand.%0A%0A">adetoyebiridwan1.0@gmail.com</a>
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=adetoyebiridwan1.0@gmail.com&amp;su=New%20video%20project%20for%20Pixel%20Studio&amp;body=Hello%20Adetoyebi%2C%0A%0AI%20saw%20your%20Pixel%20Studio%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20video%20for%20my%20brand.%0A%0A" target="_blank" rel="noopener">adetoyebiridwan1.0@gmail.com</a>
         </nav>
         <p class="footer-small">Video ads that make brands impossible to ignore.</p>
       </div>
@@ -635,6 +645,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue-bright);outlin
     chip.addEventListener("click", function(){
       chips.forEach(function(c){ c.setAttribute("aria-pressed", c === chip ? "true" : "false"); });
       var f = chip.getAttribute("data-filter");
+      document.querySelectorAll(".group-label").forEach(function(label){
+        var showLabel = f === "all" || label.getAttribute("data-group") === f;
+        label.classList.toggle("hide", !showLabel);
+        if (showLabel) label.classList.add("in");
+      });
       cards.forEach(function(card){
         var show = f === "all" || card.getAttribute("data-kind") === f;
         card.classList.toggle("hide", !show);
